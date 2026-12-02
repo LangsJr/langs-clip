@@ -255,22 +255,6 @@
       .feat h3{margin:0 0 7px;font-size:1.02rem}
       .feat p{margin:0;color:var(--muted);font-size:.9rem}
 
-      /* pricing */
-      .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px;align-items:stretch}
-      @media (max-width:860px){ .price-grid{grid-template-columns:1fr;max-width:440px;margin-left:auto;margin-right:auto} }
-      .price-card{background:var(--panel);border:1px solid var(--line-soft);border-radius:22px;padding:28px;display:flex;flex-direction:column}
-      .price-card.pop{border-color:var(--accent);background:linear-gradient(180deg,rgba(255,198,26,.07),var(--panel) 55%);position:relative}
-      .pop-tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--accent);color:var(--accent-ink);font-size:.72rem;font-weight:800;letter-spacing:.06em;padding:5px 13px;border-radius:99px;text-transform:uppercase;white-space:nowrap}
-      .price-card h3{margin:0;font-size:1.05rem}
-      .price-card .for{color:var(--faint);font-size:.86rem;margin:4px 0 16px}
-      .price{font-size:2rem;font-weight:800;letter-spacing:-.03em}
-      .price small{font-size:.9rem;color:var(--muted);font-weight:600;letter-spacing:0}
-      .price-card ul{list-style:none;margin:20px 0 24px;padding:0;display:grid;gap:11px;flex:1}
-      .price-card li{display:flex;gap:10px;color:var(--muted);font-size:.92rem;align-items:flex-start}
-      .price-card li svg{flex:none;color:var(--accent);margin-top:2px}
-      .price-card li.off{color:var(--faint)}
-      .price-card li.off svg{color:var(--faint)}
-
       /* faq */
       .faq{max-width:760px;margin:36px auto 0;display:grid;gap:12px}
       .faq details{background:var(--panel);border:1px solid var(--line-soft);border-radius:16px;padding:4px 22px}
@@ -337,6 +321,88 @@
       .sched-item .when{margin-left:auto;text-align:right;color:var(--muted);font-size:.82rem;flex:none}
       .sched-item .when b{display:block;color:var(--accent);font-size:.86rem}
 
+      /* ---------- akun & dashboard ---------- */
+      .auth-chip{display:none;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:5px 6px 5px 5px}
+      .auth-chip.show{display:inline-flex}
+      .auth-chip .avatar{width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none}
+      .auth-chip .who{line-height:1.15;text-align:left}
+      .auth-chip .who b{display:block;font-size:.84rem;max-width:130px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+      .auth-chip .who span{font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+      .auth-chip .who span.is-user{color:var(--green)}
+      .btn-logout{background:#0c0c12;border:1px solid var(--line);color:var(--muted);border-radius:99px;padding:7px 13px;font-weight:700;font-size:.8rem;min-height:36px}
+      .btn-logout:hover{color:var(--text);border-color:#3a3a4d}
+      @media (max-width:560px){ .auth-chip .who{display:none} .top-actions{gap:7px} .top-actions .btn{padding:9px 13px;font-size:.88rem} }
+
+      .account-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px;text-align:left}
+      @media (max-width:820px){ .account-grid{grid-template-columns:1fr} }
+      .role-card{background:var(--panel);border:1px solid var(--line-soft);border-radius:20px;padding:26px;display:flex;flex-direction:column}
+      .role-card.admin{border-color:rgba(255,198,26,.45);background:linear-gradient(180deg,rgba(255,198,26,.06),var(--panel) 60%)}
+      .role-card .ic{width:46px;height:46px;border-radius:13px;background:#0c0c12;border:1px solid var(--line);display:grid;place-items:center;color:var(--accent);margin-bottom:14px}
+      .role-card h3{margin:0 0 7px;font-size:1.08rem}
+      .role-card p{margin:0;color:var(--muted);font-size:.92rem}
+      .role-card ul{list-style:none;margin:16px 0 20px;padding:0;display:grid;gap:9px;flex:1}
+      .role-card li{display:flex;gap:9px;color:var(--muted);font-size:.9rem;align-items:flex-start}
+      .role-card li svg{flex:none;color:var(--accent);margin-top:2px}
+      .demo-creds{background:#0c0c12;border:1px dashed #3a3a4d;border-radius:13px;padding:12px 14px;font-size:.84rem;color:var(--muted);margin-bottom:16px;line-height:1.7}
+      .demo-creds b{color:var(--text)}
+      .demo-creds code{color:var(--accent);font-family:ui-monospace,Menlo,monospace;font-size:.82rem}
+
+      .dashboard{display:none;margin-top:26px;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:26px;text-align:left}
+      .dashboard.show{display:block}
+      .dash-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap}
+      .dash-head h3{margin:0;font-size:1.25rem;letter-spacing:-.01em}
+      .dash-head p{margin:4px 0 0;color:var(--muted);font-size:.9rem}
+      .role-badge{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:4px 10px;border-radius:99px;background:rgba(255,198,26,.14);border:1px solid rgba(255,198,26,.5);color:var(--accent);vertical-align:2px;margin-left:8px}
+      .role-badge.is-user{background:rgba(61,220,132,.1);border-color:rgba(61,220,132,.45);color:var(--green)}
+      .stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+      @media (max-width:820px){ .stat-grid{grid-template-columns:repeat(2,1fr)} }
+      .stat{background:#0c0c12;border:1px solid var(--line-soft);border-radius:15px;padding:16px}
+      .stat b{display:block;font-size:1.55rem;letter-spacing:-.02em;line-height:1.1}
+      .stat span{color:var(--faint);font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+      .dash-sub{margin:26px 0 10px;font-size:1rem}
+      .dash-note{color:var(--faint);font-size:.85rem;margin:0}
+      .user-list{display:grid;gap:10px}
+      .user-row{display:flex;align-items:center;gap:13px;background:#0c0c12;border:1px solid var(--line-soft);border-radius:14px;padding:13px 15px;flex-wrap:wrap}
+      .user-row .avatar{width:38px;height:38px;border-radius:50%;background:var(--panel-2);border:1px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:.88rem;color:var(--accent);flex:none}
+      .user-row .uinfo{min-width:170px;flex:1}
+      .user-row .uinfo b{display:block;font-size:.94rem}
+      .user-row .uinfo span{color:var(--faint);font-size:.8rem}
+      .pill{font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:4px 9px;border-radius:99px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+      .pill.admin{color:var(--accent);border-color:rgba(255,198,26,.5)}
+      .pill.aktif{color:var(--green);border-color:rgba(61,220,132,.45)}
+      .pill.nonaktif{color:var(--red);border-color:rgba(255,93,93,.45)}
+      .user-row .uact{display:flex;gap:7px;margin-left:auto}
+      .mini-btn{background:var(--panel-2);border:1px solid var(--line);color:var(--text);border-radius:9px;padding:7px 12px;font-weight:700;font-size:.8rem;min-height:36px}
+      .mini-btn:hover{border-color:#3a3a4d}
+      .mini-btn.danger{color:var(--red)}
+      .mini-btn[disabled]{opacity:.45;cursor:not-allowed}
+      .my-clips{display:grid;gap:9px}
+      .my-clip{display:flex;gap:11px;align-items:center;background:#0c0c12;border:1px solid var(--line-soft);border-radius:13px;padding:11px 14px;font-size:.9rem}
+      .my-clip .sc{margin-left:auto;color:var(--accent);font-weight:800;flex:none}
+      .empty-box{border:1px dashed #3a3a4d;border-radius:14px;padding:20px;text-align:center;color:var(--muted);font-size:.9rem}
+      .profile-form{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;margin-top:6px}
+      @media (max-width:680px){ .profile-form{grid-template-columns:1fr} .user-row .uact{margin-left:0} }
+
+      /* ---------- auth modal ---------- */
+      .auth-modal{max-width:430px}
+      .auth-tabs{display:grid;grid-template-columns:1fr 1fr;background:#0c0c12;border:1px solid var(--line);border-radius:12px;padding:4px;gap:4px;margin-bottom:18px}
+      .auth-tabs button{background:transparent;border:0;color:var(--muted);font-weight:800;font-size:.92rem;border-radius:9px;padding:9px;min-height:42px}
+      .auth-tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink)}
+      .field{margin-bottom:13px}
+      .field label{display:block;font-size:.8rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--faint);margin-bottom:7px}
+      .field input,.field select{
+        width:100%;background:#0c0c12;border:1px solid var(--line);color:var(--text);
+        border-radius:11px;padding:11px 13px;font-family:inherit;font-size:.94rem;color-scheme:dark;min-height:46px;
+      }
+      .field input:focus,.field select:focus{outline:none;border-color:var(--accent)}
+      .auth-error{display:none;color:var(--red);font-size:.86rem;font-weight:600;background:rgba(255,93,93,.08);border:1px solid rgba(255,93,93,.35);border-radius:10px;padding:10px 13px;margin-bottom:13px}
+      .auth-error.show{display:block}
+      .quick-row{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
+      @media (max-width:480px){ .quick-row{grid-template-columns:1fr} }
+      .quick-btn{background:#0c0c12;border:1px dashed #3a3a4d;color:var(--muted);border-radius:11px;padding:10px;font-weight:700;font-size:.84rem;min-height:44px}
+      .quick-btn:hover{color:var(--accent);border-color:rgba(255,198,26,.5)}
+      .auth-note{color:var(--faint);font-size:.78rem;text-align:center;margin:12px 0 0}
+
       /* toast */
       .toast{
         position:fixed;left:50%;bottom:26px;transform:translate(-50%,80px);z-index:200;
@@ -362,12 +428,20 @@
         <nav class="nav" aria-label="Utama">
           <a href="#cara-kerja">Cara Kerja</a>
           <a href="#fitur">Fitur</a>
-          <a href="#harga">Harga</a>
+          <a href="#akun">Akun</a>
           <a href="#faq">FAQ</a>
         </nav>
         <div class="top-actions">
-          <button class="btn btn-ghost" type="button" data-demo-login>Masuk</button>
-          <a class="btn btn-yellow" href="#clipper">Coba Gratis</a>
+          <span id="guestActions" style="display:contents">
+            <button class="btn btn-ghost" type="button" data-auth-open="login">Masuk</button>
+            <button class="btn btn-yellow" type="button" data-auth-open="register">Daftar Gratis</button>
+          </span>
+          <span class="auth-chip" id="authChip">
+            <span class="avatar" id="chipAvatar">L</span>
+            <span class="who"><b id="chipName">Pengguna</b><span id="chipRole">Pengguna</span></span>
+            <a class="btn-logout" href="#dashboard" id="chipDash" style="text-decoration:none;display:inline-flex;align-items:center">Dashboard</a>
+            <button class="btn-logout" type="button" id="logoutBtn">Keluar</button>
+          </span>
         </div>
       </div>
     </header>
@@ -561,53 +635,93 @@
       </div>
     </section>
 
-    <!-- ======= HARGA ======= -->
-    <section class="block" id="harga">
+    <!-- ======= AKUN ======= -->
+    <section class="block" id="akun">
       <div class="wrap">
-        <p class="kicker">Harga</p>
-        <h2 class="sec-title">Mulai gratis, naik kelas kapan aja</h2>
-        <p class="sec-sub">Harga dalam Rupiah, bayar pakai QRIS, e-wallet, atau transfer bank. Tanpa kartu kredit.</p>
-        <div class="price-grid">
-          <article class="price-card">
-            <h3>Gratis</h3>
-            <p class="for">Buat coba-coba dulu</p>
-            <div class="price">Rp0<small> /selamanya</small></div>
+        <p class="kicker">Akun</p>
+        <h2 class="sec-title">Satu akun buat semua klipmu</h2>
+        <p class="sec-sub">Daftar gratis, masuk, dan semua fitur langsung terbuka — buat klip tanpa batas, simpan riwayatnya, dan atur jadwal posting dari dashboard kamu.</p>
+        <div class="account-grid">
+          <article class="role-card">
+            <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div>
+            <h3>Akun Pengguna</h3>
+            <p>Buat kreator yang motong dan posting klip setiap hari.</p>
             <ul>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 25 klip per bulan</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Subtitle otomatis Bahasa Indonesia</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Skor viral &amp; judul AI</li>
-              <li class="off"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg> Ada watermark Langs Clip</li>
-              <li class="off"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg> Tanpa jadwal posting</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Buat klip tanpa batas, semua fitur terbuka</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Dashboard pribadi: riwayat klip &amp; jadwal postingmu</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Atur nama tampilan &amp; kategori favorit</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Jadwal posting ke TikTok, Reels &amp; Shorts</li>
             </ul>
-            <a class="btn btn-dark" href="#clipper" style="width:100%">Mulai Gratis</a>
+            <div class="demo-creds">Akun demo pengguna — email <code>rina@demo.id</code> · kata sandi <code>user123</code></div>
+            <button class="btn btn-yellow" type="button" data-quick-login="user" style="width:100%">Masuk sebagai Pengguna Demo</button>
           </article>
-          <article class="price-card pop">
-            <span class="pop-tag">Paling Laris</span>
-            <h3>Kreator</h3>
-            <p class="for">Buat kreator yang posting tiap hari</p>
-            <div class="price">Rp49rb<small> /bulan</small></div>
+          <article class="role-card admin">
+            <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9.5 12l2 2 3.5-4"/></svg></div>
+            <h3>Akun Admin</h3>
+            <p>Buat pengelola Langs Clip yang ngurus pengguna dan aktivitas platform.</p>
             <ul>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 300 klip per bulan</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Tanpa watermark, kualitas 1080p</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Semua gaya subtitle + template brand</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Jadwal posting 3 platform</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Video sumber sampai 4 jam</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Lihat ringkasan: total pengguna, klip &amp; jadwal</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Kelola daftar pengguna: aktifkan / nonaktifkan</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Hapus akun pengguna yang melanggar aturan</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Semua akun pengguna baru langsung muncul di dashboard admin</li>
             </ul>
-            <button class="btn btn-yellow" type="button" data-demo-login style="width:100%">Pilih Kreator</button>
+            <div class="demo-creds">Akun demo admin — email <code>admin@langsclip.id</code> · kata sandi <code>admin123</code></div>
+            <button class="btn btn-dark" type="button" data-quick-login="admin" style="width:100%">Masuk sebagai Admin Demo</button>
           </article>
-          <article class="price-card">
-            <h3>Tim &amp; Agensi</h3>
-            <p class="for">Buat tim dan banyak channel</p>
-            <div class="price">Rp149rb<small> /bulan</small></div>
-            <ul>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 1.500 klip per bulan</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 5 kursi tim &amp; folder bersama</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Prioritas antrean proses</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Jadwal posting tanpa batas akun</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Dukungan prioritas via WhatsApp</li>
-            </ul>
-            <button class="btn btn-dark" type="button" data-demo-login style="width:100%">Pilih Tim &amp; Agensi</button>
-          </article>
+        </div>
+        <p class="sec-sub" style="margin-top:22px;font-size:.9rem">Belum punya akun? <a href="#akun" data-auth-open="register" style="color:var(--accent);font-weight:700">Daftar gratis di sini</a> — pilih peran Pengguna atau Admin saat mendaftar. Akun tersimpan hanya selama sesi ini.</p>
+
+        <!-- ======= DASHBOARD ======= -->
+        <div class="dashboard" id="dashboard" aria-live="polite">
+          <div class="dash-head">
+            <div>
+              <h3><span id="dashTitle">Dashboard</span><span class="role-badge" id="dashRoleBadge">Pengguna</span></h3>
+              <p id="dashSub">Masuk dulu untuk melihat dashboard kamu.</p>
+            </div>
+            <button class="btn btn-ghost" type="button" id="dashLogout">Keluar Akun</button>
+          </div>
+
+          <!-- tampilan pengguna -->
+          <div id="userDash">
+            <div class="stat-grid">
+              <div class="stat"><b id="statMyClips">0</b><span>Klip saya buat</span></div>
+              <div class="stat"><b id="statMySched">0</b><span>Jadwal posting saya</span></div>
+              <div class="stat"><b id="statMyBest">—</b><span>Skor viral terbaik</span></div>
+              <div class="stat"><b id="statMyFav">Podcast</b><span>Kategori favorit</span></div>
+            </div>
+            <h4 class="dash-sub">Klip terakhir saya</h4>
+            <div class="my-clips" id="myClipsList">
+              <div class="empty-box">Belum ada klip di sesi ini. Buat klip pertamamu di <a href="#clipper" style="color:var(--accent);font-weight:700">alat clipper di atas</a>, nanti riwayatnya muncul di sini.</div>
+            </div>
+            <h4 class="dash-sub">Profil saya</h4>
+            <form class="profile-form" id="profileForm">
+              <div class="field" style="margin:0"><label for="profName">Nama tampilan</label><input id="profName" type="text" autocomplete="name" /></div>
+              <div class="field" style="margin:0"><label for="profFav">Kategori favorit</label>
+                <select id="profFav">
+                  <option value="podcast">Podcast</option>
+                  <option value="gaming">Gaming</option>
+                  <option value="edukasi">Edukasi</option>
+                  <option value="komedi">Komedi</option>
+                  <option value="bisnis">Bisnis</option>
+                  <option value="musik">Musik</option>
+                </select>
+              </div>
+              <button class="btn btn-yellow" type="submit" style="align-self:end">Simpan Profil</button>
+            </form>
+          </div>
+
+          <!-- tampilan admin -->
+          <div id="adminDash" style="display:none">
+            <div class="stat-grid">
+              <div class="stat"><b id="statTotalUsers">0</b><span>Total pengguna</span></div>
+              <div class="stat"><b id="statActiveUsers">0</b><span>Pengguna aktif</span></div>
+              <div class="stat"><b id="statTotalClips">0</b><span>Klip dibuat (sesi ini)</span></div>
+              <div class="stat"><b id="statTotalSched">0</b><span>Jadwal posting (sesi ini)</span></div>
+            </div>
+            <h4 class="dash-sub">Daftar pengguna</h4>
+            <p class="dash-note" style="margin-bottom:12px">Aktifkan, nonaktifkan, atau hapus akun pengguna. Akun admin tidak bisa diubah dari sini.</p>
+            <div class="user-list" id="userList"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -632,7 +746,11 @@
           </details>
           <details>
             <summary>Bisa posting otomatis ke TikTok dan Reels? <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
-            <p>Bisa, di paket Kreator ke atas. Hubungkan akun TikTok, Instagram, dan YouTube kamu sekali, lalu atur jadwalnya per klip — sisanya terposting sendiri di jam yang kamu pilih.</p>
+            <p>Bisa, untuk semua akun pengguna. Hubungkan akun TikTok, Instagram, dan YouTube kamu sekali, lalu atur jadwalnya per klip — sisanya terposting sendiri di jam yang kamu pilih.</p>
+          </details>
+          <details>
+            <summary>Apa bedanya akun Pengguna dan akun Admin? <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <p>Akun Pengguna buat kreator: bikin klip tanpa batas, lihat riwayat klip dan jadwal posting di dashboard pribadi. Akun Admin buat pengelola Langs Clip: memantau total pengguna dan aktivitas, serta mengaktifkan, menonaktifkan, atau menghapus akun pengguna dari dashboard admin. Kamu memilih perannya saat mendaftar.</p>
           </details>
           <details>
             <summary>Apakah videoku dipakai untuk melatih AI? <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
@@ -654,11 +772,68 @@
         <nav aria-label="Footer">
           <a href="#cara-kerja">Cara Kerja</a>
           <a href="#fitur">Fitur</a>
-          <a href="#harga">Harga</a>
+          <a href="#akun">Akun</a>
           <a href="#faq">FAQ</a>
         </nav>
       </div>
     </footer>
+
+    <!-- ======= AUTH MODAL ======= -->
+    <div class="modal-back" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <div class="modal auth-modal">
+        <div class="modal-head">
+          <h3 id="authTitle">Akun Langs Clip</h3>
+          <button class="x-btn" type="button" id="authClose" aria-label="Tutup form akun">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div class="auth-tabs" role="tablist" aria-label="Masuk atau daftar">
+          <button type="button" role="tab" id="tabLogin" aria-selected="true">Masuk</button>
+          <button type="button" role="tab" id="tabRegister" aria-selected="false">Daftar</button>
+        </div>
+        <p class="auth-error" id="authError"></p>
+
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <label for="loginEmail">Email</label>
+            <input id="loginEmail" type="email" placeholder="nama@email.id" autocomplete="email" />
+          </div>
+          <div class="field">
+            <label for="loginPass">Kata Sandi</label>
+            <input id="loginPass" type="password" placeholder="Kata sandimu" autocomplete="current-password" />
+          </div>
+          <button class="btn btn-yellow" type="submit" style="width:100%">Masuk ke Akun Saya</button>
+          <div class="quick-row">
+            <button class="quick-btn" type="button" data-quick-login="admin">Masuk sebagai Admin Demo</button>
+            <button class="quick-btn" type="button" data-quick-login="user">Masuk sebagai Pengguna Demo</button>
+          </div>
+        </form>
+
+        <form id="registerForm" style="display:none" novalidate>
+          <div class="field">
+            <label for="regName">Nama Lengkap</label>
+            <input id="regName" type="text" placeholder="Nama kamu" autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="regEmail">Email</label>
+            <input id="regEmail" type="email" placeholder="nama@email.id" autocomplete="email" />
+          </div>
+          <div class="field">
+            <label for="regPass">Kata Sandi</label>
+            <input id="regPass" type="password" placeholder="Minimal 6 karakter" autocomplete="new-password" />
+          </div>
+          <div class="field">
+            <label for="regRole">Daftar sebagai</label>
+            <select id="regRole">
+              <option value="user">Pengguna — buat &amp; kelola klip saya</option>
+              <option value="admin">Admin — kelola pengguna Langs Clip</option>
+            </select>
+          </div>
+          <button class="btn btn-yellow" type="submit" style="width:100%">Buat Akun Gratis</button>
+        </form>
+        <p class="auth-note">Akun tersimpan hanya selama sesi ini — daftar ulang kalau halaman dimuat ulang.</p>
+      </div>
+    </div>
 
     <!-- ======= PLAYER MODAL ======= -->
     <div class="modal-back" id="playerModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
@@ -1001,6 +1176,7 @@
           runProgress(function(){
             currentClips = buildClips();
             renderClips();
+            recordClips(currentClips);
             btn.disabled = false;
             btn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg> Buat Klip Sekarang';
             $("#progressBox").classList.remove("show");
@@ -1084,16 +1260,242 @@
             '<div class="when"><b>' + platform + '</b>' + whenText + '</div>';
           items.appendChild(item);
           list.classList.add("show");
+          recordSchedule();
           closePlayer();
           toast("Terjadwal ke " + platform + " — " + whenText);
           list.scrollIntoView({ behavior:"smooth", block:"center" });
         });
 
-        /* ---------------- misc ---------------- */
-        $$("[data-demo-login]").forEach(function(b){
-          b.addEventListener("click", function(){
-            toast("Ini versi demo — fitur masuk & berlangganan belum aktif di halaman ini");
+        /* ---------------- akun: admin & pengguna ---------------- */
+        var KAT_LABEL = { podcast:"Podcast", gaming:"Gaming", edukasi:"Edukasi", komedi:"Komedi", bisnis:"Bisnis", musik:"Musik" };
+        var users = [
+          { name:"Admin Langs Clip", email:"admin@langsclip.id", pass:"admin123", role:"admin", status:"aktif", joined:"1 Des 2026", fav:"podcast", myClips:[], mySched:0 },
+          { name:"Rina Putri", email:"rina@demo.id", pass:"user123", role:"user", status:"aktif", joined:"2 Des 2026", fav:"podcast", myClips:[], mySched:0 },
+          { name:"Budi Hartono", email:"budi@demo.id", pass:"user123", role:"user", status:"aktif", joined:"2 Des 2026", fav:"gaming", myClips:[], mySched:0 },
+          { name:"Sari Dewi", email:"sari@demo.id", pass:"user123", role:"user", status:"nonaktif", joined:"3 Des 2026", fav:"bisnis", myClips:[], mySched:0 }
+        ];
+        var currentUser = null;
+        var sessionClipTotal = 0, sessionSchedTotal = 0;
+
+        function esc(s){
+          return String(s == null ? "" : s).replace(/[&<>"']/g, function(ch){
+            return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[ch];
           });
+        }
+        function initials(name){
+          var parts = String(name || "?").trim().split(/\s+/);
+          return ((parts[0] || "?").charAt(0) + (parts.length > 1 ? parts[parts.length - 1].charAt(0) : "")).toUpperCase();
+        }
+        function findUser(email){
+          email = String(email || "").trim().toLowerCase();
+          for (var i = 0; i < users.length; i++){ if (users[i].email.toLowerCase() === email) return users[i]; }
+          return null;
+        }
+
+        function renderDashboard(){
+          var dash = $("#dashboard");
+          if (!currentUser){ dash.classList.remove("show"); return; }
+          dash.classList.add("show");
+          var isAdmin = currentUser.role === "admin";
+          $("#dashTitle").textContent = isAdmin ? "Dashboard Admin" : "Dashboard Saya";
+          var badge = $("#dashRoleBadge");
+          badge.textContent = isAdmin ? "Admin" : "Pengguna";
+          badge.className = "role-badge" + (isAdmin ? "" : " is-user");
+          $("#dashSub").textContent = (isAdmin ? "Kelola pengguna dan pantau aktivitas Langs Clip sesi ini." : "Halo, " + currentUser.name + " — ini riwayat klip dan jadwal postingmu di sesi ini.");
+          $("#userDash").style.display = isAdmin ? "none" : "";
+          $("#adminDash").style.display = isAdmin ? "" : "none";
+          if (isAdmin) renderAdminDash(); else renderUserDash();
+        }
+        function renderUserDash(){
+          if (!currentUser) return;
+          var clips = currentUser.myClips || [];
+          $("#statMyClips").textContent = clips.length;
+          $("#statMySched").textContent = currentUser.mySched || 0;
+          var best = "—";
+          clips.forEach(function(c){ if (best === "—" || c.score > best) best = c.score; });
+          $("#statMyBest").textContent = best;
+          $("#statMyFav").textContent = KAT_LABEL[currentUser.fav] || "Podcast";
+          var list = $("#myClipsList");
+          if (!clips.length){
+            list.innerHTML = '<div class="empty-box">Belum ada klip di sesi ini. Buat klip pertamamu di <a href="#clipper" style="color:var(--accent);font-weight:700">alat clipper di atas</a>, nanti riwayatnya muncul di sini.</div>';
+          } else {
+            list.innerHTML = "";
+            clips.slice(0, 6).forEach(function(c){
+              var row = document.createElement("div");
+              row.className = "my-clip";
+              row.innerHTML = "<span>" + esc(c.t) + '</span><span class="sc">' + c.score + "</span>";
+              list.appendChild(row);
+            });
+          }
+          $("#profName").value = currentUser.name;
+          $("#profFav").value = currentUser.fav || "podcast";
+        }
+        function renderAdminDash(){
+          $("#statTotalUsers").textContent = users.length;
+          $("#statActiveUsers").textContent = users.filter(function(u){ return u.status === "aktif"; }).length;
+          $("#statTotalClips").textContent = sessionClipTotal;
+          $("#statTotalSched").textContent = sessionSchedTotal;
+          var list = $("#userList");
+          list.innerHTML = "";
+          users.forEach(function(u){
+            var row = document.createElement("div");
+            row.className = "user-row";
+            var isAdminRow = u.role === "admin";
+            row.innerHTML =
+              '<span class="avatar">' + esc(initials(u.name)) + "</span>" +
+              '<div class="uinfo"><b>' + esc(u.name) + "</b><span>" + esc(u.email) + " · Bergabung " + esc(u.joined) + " · " + ((u.myClips || []).length) + " klip</span></div>" +
+              '<span class="pill' + (isAdminRow ? " admin" : "") + '">' + (isAdminRow ? "Admin" : "Pengguna") + "</span>" +
+              '<span class="pill ' + u.status + '">' + (u.status === "aktif" ? "Aktif" : "Nonaktif") + "</span>" +
+              '<div class="uact">' +
+                (isAdminRow
+                  ? '<button class="mini-btn" type="button" disabled>Akun admin</button>'
+                  : '<button class="mini-btn" type="button" data-toggle="' + esc(u.email) + '">' + (u.status === "aktif" ? "Nonaktifkan" : "Aktifkan") + "</button>" +
+                    '<button class="mini-btn danger" type="button" data-del="' + esc(u.email) + '">Hapus</button>') +
+              "</div>";
+            list.appendChild(row);
+          });
+          $$("[data-toggle]", list).forEach(function(b){
+            b.addEventListener("click", function(){
+              var u = findUser(b.getAttribute("data-toggle"));
+              if (!u) return;
+              u.status = u.status === "aktif" ? "nonaktif" : "aktif";
+              renderAdminDash();
+              toast("Akun " + u.name + " sekarang " + (u.status === "aktif" ? "aktif" : "nonaktif"));
+            });
+          });
+          $$("[data-del]", list).forEach(function(b){
+            b.addEventListener("click", function(){
+              var u = findUser(b.getAttribute("data-del"));
+              if (!u) return;
+              users = users.filter(function(x){ return x !== u; });
+              renderAdminDash();
+              toast("Akun " + u.name + " sudah dihapus");
+            });
+          });
+        }
+        function renderAuthState(){
+          var guest = $("#guestActions"), chip = $("#authChip");
+          if (currentUser){
+            guest.style.display = "none";
+            chip.classList.add("show");
+            $("#chipAvatar").textContent = initials(currentUser.name);
+            $("#chipName").textContent = currentUser.name;
+            var roleEl = $("#chipRole");
+            roleEl.textContent = currentUser.role === "admin" ? "Admin" : "Pengguna";
+            roleEl.className = currentUser.role === "admin" ? "" : "is-user";
+          } else {
+            guest.style.display = "contents";
+            chip.classList.remove("show");
+          }
+          renderDashboard();
+        }
+        function recordClips(clips){
+          sessionClipTotal += clips.length;
+          if (currentUser){
+            currentUser.myClips = clips.map(function(c){ return { t:c.t, score:c.score }; }).concat(currentUser.myClips || []);
+            renderDashboard();
+          }
+        }
+        function recordSchedule(){
+          sessionSchedTotal += 1;
+          if (currentUser){
+            currentUser.mySched = (currentUser.mySched || 0) + 1;
+            renderDashboard();
+          }
+        }
+
+        /* auth modal */
+        var authModal = $("#authModal");
+        function authError(msg){
+          var e = $("#authError");
+          if (!msg){ e.classList.remove("show"); e.textContent = ""; return; }
+          e.textContent = msg; e.classList.add("show");
+        }
+        function setAuthTab(mode){
+          var login = mode !== "register";
+          $("#tabLogin").setAttribute("aria-selected", login ? "true" : "false");
+          $("#tabRegister").setAttribute("aria-selected", login ? "false" : "true");
+          $("#loginForm").style.display = login ? "" : "none";
+          $("#registerForm").style.display = login ? "none" : "";
+          $("#authTitle").textContent = login ? "Masuk ke Langs Clip" : "Daftar Akun Gratis";
+          authError("");
+        }
+        function openAuth(mode){
+          setAuthTab(mode);
+          authModal.classList.add("open");
+          document.body.style.overflow = "hidden";
+          var first = mode === "register" ? $("#regName") : $("#loginEmail");
+          if (first) first.focus();
+        }
+        function closeAuth(){
+          authModal.classList.remove("open");
+          document.body.style.overflow = "";
+        }
+        function loginSuccess(u, silent){
+          currentUser = u;
+          closeAuth();
+          renderAuthState();
+          if (!silent){
+            toast("Selamat datang, " + u.name + (u.role === "admin" ? " — kamu masuk sebagai Admin" : ""));
+            setTimeout(function(){ $("#dashboard").scrollIntoView({ behavior:"smooth", block:"start" }); }, 60);
+          }
+        }
+        function doLogout(){
+          if (!currentUser) return;
+          var name = currentUser.name;
+          currentUser = null;
+          renderAuthState();
+          toast("Sampai jumpa, " + name + " — kamu sudah keluar");
+        }
+        $("#tabLogin").addEventListener("click", function(){ setAuthTab("login"); });
+        $("#tabRegister").addEventListener("click", function(){ setAuthTab("register"); });
+        $("#authClose").addEventListener("click", closeAuth);
+        authModal.addEventListener("click", function(e){ if (e.target === authModal) closeAuth(); });
+        document.addEventListener("keydown", function(e){ if (e.key === "Escape" && authModal.classList.contains("open")) closeAuth(); });
+        $$("[data-auth-open]").forEach(function(b){
+          b.addEventListener("click", function(e){
+            e.preventDefault();
+            openAuth(b.getAttribute("data-auth-open"));
+          });
+        });
+        $$("[data-quick-login]").forEach(function(b){
+          b.addEventListener("click", function(){
+            var u = findUser(b.getAttribute("data-quick-login") === "admin" ? "admin@langsclip.id" : "rina@demo.id");
+            if (u) loginSuccess(u);
+          });
+        });
+        $("#loginForm").addEventListener("submit", function(e){
+          e.preventDefault();
+          var email = $("#loginEmail").value, pass = $("#loginPass").value;
+          var u = findUser(email);
+          if (!u) { authError("Email ini belum terdaftar. Daftar dulu yuk, gratis."); return; }
+          if (u.pass !== pass) { authError("Kata sandinya salah. Coba lagi ya."); return; }
+          if (u.status !== "aktif") { authError("Akun ini sedang nonaktif. Hubungi admin Langs Clip untuk mengaktifkannya lagi."); return; }
+          loginSuccess(u);
+        });
+        $("#registerForm").addEventListener("submit", function(e){
+          e.preventDefault();
+          var name = $("#regName").value.trim(), email = $("#regEmail").value.trim(), pass = $("#regPass").value;
+          var role = $("#regRole").value === "admin" ? "admin" : "user";
+          if (name.length < 2) { authError("Isi nama kamu dulu ya (minimal 2 huruf)."); return; }
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { authError("Format email-nya belum benar. Contoh: nama@email.id"); return; }
+          if (findUser(email)) { authError("Email ini sudah terdaftar. Langsung masuk aja."); return; }
+          if (pass.length < 6) { authError("Kata sandi minimal 6 karakter ya."); return; }
+          var joined = new Date().toLocaleDateString("id-ID", { day:"numeric", month:"short", year:"numeric" });
+          var u = { name:name, email:email, pass:pass, role:role, status:"aktif", joined:joined, fav:"podcast", myClips:[], mySched:0 };
+          users.push(u);
+          loginSuccess(u);
+        });
+        $("#logoutBtn").addEventListener("click", doLogout);
+        $("#dashLogout").addEventListener("click", doLogout);
+        $("#profileForm").addEventListener("submit", function(e){
+          e.preventDefault();
+          if (!currentUser) return;
+          var name = $("#profName").value.trim();
+          if (name.length >= 2) currentUser.name = name;
+          currentUser.fav = $("#profFav").value;
+          renderAuthState();
+          toast("Profil tersimpan — halo, " + currentUser.name);
         });
       })();
     </script>
